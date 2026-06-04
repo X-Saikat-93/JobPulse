@@ -1,0 +1,19 @@
+# ── Secrets & Config ──
+.env
+
+# ── Sensitive Data (PII) ──
+sent_log.csv
+*.csv
+!sample.csv
+*.pdf
+
+# ── Generated Files ──
+previews/
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# ── OS Files ──
+.DS_Store
+Thumbs.db
